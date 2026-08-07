@@ -1,0 +1,93 @@
+import type { Product } from '@/types';
+
+export const siteConfig = {
+  name: 'TCE-B',
+  navItems: [
+    { label: 'Home', href: '/' },
+    { label: 'Shop', href: '/shop' },
+    { label: 'Categories', href: '/categories' },
+    { label: 'Contact', href: '/contact' },
+  ],
+  categories: ['Clothing', 'Electronics', 'Home Products', 'Beauty & Personal Care'] as const,
+  featuredColors: {
+    Clothing: '#f5d0c5',
+    Electronics: '#d9e7ff',
+    'Home Products': '#dff5d7',
+    'Beauty & Personal Care': '#f4d8ff',
+  },
+};
+
+export const defaultProducts: Product[] = [
+  {
+    id: 'prod-1',
+    title: 'Essential Cotton Tee',
+    description: 'Soft premium cotton for daily comfort.',
+    price: 29,
+    category: 'Clothing',
+    image: 'https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80',
+    featured: true,
+    color: '#f5d0c5',
+  },
+  {
+    id: 'prod-2',
+    title: 'Aura Wireless Earbuds',
+    description: 'Compact, clear audio with all-day battery.',
+    price: 89,
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=900&q=80',
+    featured: true,
+    color: '#d9e7ff',
+  },
+  {
+    id: 'prod-3',
+    title: 'Luma Desk Lamp',
+    description: 'Warm minimal lighting for modern spaces.',
+    price: 64,
+    category: 'Home Products',
+    image: 'https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80',
+    featured: true,
+    color: '#dff5d7',
+  },
+  {
+    id: 'prod-4',
+    title: 'Glow Ritual Serum',
+    description: 'Hydrating care for visibly radiant skin.',
+    price: 42,
+    category: 'Beauty & Personal Care',
+    image: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80',
+    featured: true,
+    color: '#f4d8ff',
+  },
+  {
+    id: 'prod-5',
+    title: 'Everyday Knit Hoodie',
+    description: 'Warm and flexible layering staple.',
+    price: 54,
+    category: 'Clothing',
+    image: 'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 'prod-6',
+    title: 'Nova Bluetooth Speaker',
+    description: 'Rich sound with room-filling bass.',
+    price: 120,
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1518444065439-e933c06ce9cd?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 'prod-7',
+    title: 'Breeze Ceramic Set',
+    description: 'Elegant, durable home essentials.',
+    price: 76,
+    category: 'Home Products',
+    image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80',
+  },
+  {
+    id: 'prod-8',
+    title: 'Velvet Care Kit',
+    description: 'Clean beauty essentials in one routine.',
+    price: 48,
+    category: 'Beauty & Personal Care',
+    image: 'https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=900&q=80',
+  },
+];
